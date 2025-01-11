@@ -1,0 +1,26 @@
+{
+  "name": "nasa-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "install-server": "npm install --prefix server",
+    "install-client": "npm install --prefix client",
+    "install":"npm run install-server && npm run install-client",
+    "server":"npm run watch --prefix server",
+    "client":"npm start --prefix client",
+    "watch":"npm run server & npm run client",
+    "test": "npm run test --prefix server && npm run test --prefix client"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://sharmabhushan219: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@github.com/sharmabhushan219/n_project-node-react.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sharmabhushan219/n_project-node-react/issues"
+  },
+  "homepage": "https://github.com/sharmabhushan219/n_project-node-react#readme",
+  "description": ""
+}
