@@ -3,12 +3,14 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "client-build": "npm run build --prefix client",
     "install-server": "npm install --prefix server",
     "install-client": "npm install --prefix client",
-    "install":"npm run install-server && npm run install-client",
-    "server":"npm run watch --prefix server",
-    "client":"npm start --prefix client",
-    "watch":"npm run server & npm run client",
+    "install": "npm run install-server && npm run install-client",
+    "server": "npm run watch --prefix server",
+    "client": "npm start --prefix client",
+    "watch": "npm run server & npm run client",
+    "deploy": "npm run build --prefix client && npm start --prefix server",
     "test": "npm run test --prefix server && npm run test --prefix client"
   },
   "repository": {
@@ -22,5 +24,8 @@
     "url": "https://github.com/sharmabhushan219/n_project-node-react/issues"
   },
   "homepage": "https://github.com/sharmabhushan219/n_project-node-react#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "morgan": "^1.10.0"
+  }
 }
