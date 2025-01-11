@@ -35,8 +35,12 @@ function loadPlanetsData(){
 });
   }); 
 }
+
+function getAllPlanets(){
+    return habitablePlanets;
+}
 console.log(habitablePlanets)
 module.exports = {
     loadPlanetsData,
-    planets:habitablePlanets
+    getAllPlanets
 }
